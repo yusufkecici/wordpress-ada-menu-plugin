@@ -1,0 +1,15 @@
+# Geliştirme kütüphaneleri
+/node_modules/
+/vendor/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# Log ve debug dosyaları
+*.log
+debug.log
